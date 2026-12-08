@@ -1,0 +1,36 @@
+{
+  "repository": "deepfake-xai-robustness-df40",
+  "prepared_on": "2026-12-08",
+  "purpose": "summary-only repository for matched DF40 GenD/CLIP experimental outcomes",
+  "num_image_ids": 240,
+  "methods": 8,
+  "real_images": 120,
+  "fake_images": 120,
+  "models": {
+    "CLIP": {
+      "xai_methods": 5,
+      "attack_records": 19200,
+      "clean_correct": 150
+    },
+    "GenD": {
+      "xai_methods": 3,
+      "attack_records": 11520,
+      "clean_correct": 187
+    }
+  },
+  "jointly_clean_correct_images": 118,
+  "joint_clean_classes": {
+    "real": 86,
+    "fake": 32
+  },
+  "paired_attack_cases": 5664,
+  "paired_setting_tests": 48,
+  "holm_significant_setting_tests": 7,
+  "gend_faithfulness_curves": 720,
+  "limitations": [
+    "original Pearson faithfulness missing",
+    "no matched CLIP AUC faithfulness",
+    "GenD LIME attack settings incomplete",
+    "cannot isolate architecture causally"
+  ]
+}

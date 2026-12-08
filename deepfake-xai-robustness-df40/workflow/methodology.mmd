@@ -1,0 +1,26 @@
+flowchart TD
+    A["DF40 evaluation subset<br/>8 methods · 15 real + 15 fake each<br/>240 matched images; e4e excluded"]
+    B["Shared image IDs + class labels"]
+    C["CLIP ViT-L/14 baseline<br/>clean predictions + 5 XAI maps"]
+    D["GenD<br/>clean predictions + 3 XAI maps"]
+    E["SLIC superpixels + attribution ranking<br/>Top-1 · Top-2 · Top-3 · Flop-1"]
+    F["Four attacks on selected regions<br/>FGSM · I-FGSM · PGD · GNP"]
+    G["Reclassify attacked images<br/>Save clean/attacked correctness, flips and ASR"]
+    H["CLIP: 19,200 attack records<br/>GenD: 11,520 attack records"]
+    I["Pair image IDs<br/>118 clean-correct for BOTH models"]
+    J["Compare ASR by XAI, attack, region and true class<br/>Paired statistics + Holm adjustment"]
+    K["GenD-only additional analysis<br/>Deletion/insertion AUC vs random control"]
+    L["Findings + limitations<br/>Strong attacks saturate; causal mechanism unproven"]
+    A-->B
+    B-->C
+    B-->D
+    C-->E
+    D-->E
+    E-->F
+    F-->G
+    G-->H
+    H-->I
+    I-->J
+    D-.->K
+    J-->L
+    K-.->L

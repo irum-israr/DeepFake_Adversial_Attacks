@@ -1,0 +1,5 @@
+attack,attack_success_gend,attack_success_clip
+FGSM,34.04,12.076
+GNP,98.799,99.647
+I-FGSM,98.234,99.647
+PGD,99.223,100.0
